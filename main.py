@@ -41,6 +41,7 @@ class SandwichMachine:
     def __init__(self, machine_resources):
         """Receives resources as input.
            Hint: bind input variable to self variable"""
+        self.machine_resources = machine_resources
 
     def check_resources(self, ingredients):
         """Returns True when order can be made, False if ingredients are insufficient."""
