@@ -3,8 +3,8 @@ from sqlalchemy.orm import Session
 from fastapi.middleware.cors import CORSMiddleware
 
 from .models import models, schemas
-from .controllers import orders
 from .dependencies.database import engine, get_db
+from .controllers import orders, sandwiches, resources, recipes, order_details
 
 models.Base.metadata.create_all(bind=engine)
 
